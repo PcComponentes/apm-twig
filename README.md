@@ -1,5 +1,7 @@
 # Elastic APM for Twig
 
+> **This package has been abandoned** in favor of the official Elastic APM PHP agent. See [elastic/apm-agent-php](https://github.com/elastic/apm-agent-php).
+
 This library supports Span traces of [Twig](https://github.com/twigphp/Twig) renderings.
 
 ## Installation
